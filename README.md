@@ -10,7 +10,7 @@ This project is a minimal neural network engine inspired by micrograd, implement
 ## Getting Started
 1. Clone this repository:
    ```sh
-   git clone <your-repo-url>
+   git clone https://github.com/bhanuprakash-18/micrograd.git
    cd Micrograd
    ```
 2. (Optional) Create a virtual environment:
